@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "name": "All products | Books to Scrape - Sandbox",
+        "phone": "510662022830",
+        "email": "Not found",
+        "website": "https://books.toscrape.com/",
+        "contacted": "No"
+    },
+    {
+        "id": 2,
+        "name": "A Light in the Attic | Books to Scrape - Sandbox",
+        "phone": "Not found",
+        "email": "Not found",
+        "website": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+        "contacted": "No"
+    }
+]
